@@ -1,38 +1,24 @@
-### Hi there I'm Raoof 👋
+# Hi, I'm Raoof
 
-<!--
-**Ra00f1/Ra00f1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer based in Turkey. I work on LLM agents and computer vision, and I like finding out why a model fails as much as getting it to work.
 
-Here are some ideas to get you started:
+Currently an AI Engineer intern at Novus. Computer Engineering graduate, Marmara University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## Projects
 
-&emsp;              TAB Space
-<br/><br/>          Empty Line
--->
+**[Agent Lens](https://github.com/Ra00f1/Agent-Lens)**: a desktop app that draws the architecture of an agentic project as an interactive graph. It reads the agents from MongoDB and the code from Python source, and lights up nodes live while a workflow runs.
+`Python` `FastAPI` `React` `TypeScript` `Tauri`
 
-✨ Data enthusiast and aspiring ML/DL engineer at Marmara University, passionate about using machine learning to unlock insights from data.
-      <br/><br/>
-🔭 I'm currently competing on Kaggle competitions to get more experience working with different types of data, while trying to understand which methods suit which types of data.
+**[Person Re-Identification](https://github.com/Ra00f1/Person-re_identification)**: finds the same person across two cameras. My first version overfit badly, so I tracked down the bugs and rebuilt it. It now reaches 49.9% Rank-1 on iLIDS-VID video, against 4.1% for untrained ResNet-50 features.
+`PyTorch` `Computer vision` `Metric learning`
 
-&emsp;&emsp; :page_facing_up: **Languages**: Python, Java
-  <br/><br/>
-&emsp;&emsp; :hammer: **Tools**: Pycharm, Intellij, Github, Docker
+**[MyFridge](https://github.com/Ra00f1/170421992_Raoof_Agh_MyFridge)**: graduation project, built by a team of three. Reads grocery receipts with YOLOv8 and OCR, tracks what's in your fridge, and suggests recipes with an LLM.
+`YOLOv8` `OCR` `Gemini` `Spring Boot` `Kotlin`
 
-## Skills
-[![My Skills](https://skillicons.dev/icons?i=python,tensorflow,pycharm,idea,visualstudio,github,java,mysql,notion,unity,arduino)](https://skillicons.dev)
+## Tools
 
-## Learning
-[![My Skills](https://skillicons.dev/icons?i=docker,pytorch,r)](https://skillicons.dev)
+Python, PyTorch, TensorFlow, FastAPI, Docker, MongoDB, TypeScript, Java
 
-## Github Stats
-![Raoof's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ra00f1&show_icons=true&theme=radical)
+## Contact
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ra00f1&hide_progress=false&hide=ShaderLab,HLSL)
+[LinkedIn](https://www.linkedin.com/in/raoof-agh)
